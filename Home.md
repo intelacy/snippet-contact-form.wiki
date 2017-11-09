@@ -1,1 +1,1 @@
-Welcome to the snippet-contact-form wiki!
+# Snippet Contact Form wiki
